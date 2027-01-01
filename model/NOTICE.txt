@@ -1,0 +1,4 @@
+MobileNet V2 0.50 224 classification model, Google / TensorFlow Hub.
+Source: https://tfhub.dev/google/imagenet/mobilenet_v2_050_224/classification/2
+Model files are served locally by Pocket World, inference runs on-device.
+TensorFlow.js and model code: Apache-2.0. No user photos are transmitted.
